@@ -1,0 +1,10 @@
+嗯，经过考虑，不打算直接开放java自己的list，而是：
+```Java
+IntArrayList;
+LongArrayList;
+DoubleArrayList;
+FloatArrayList;
+ObjectArrayList;
+BooleanArrayList;
+```
+它们相比于java自己的ArrayList更加高效，通过```.of(T...)```方法可以快速创建出一个新的List。
